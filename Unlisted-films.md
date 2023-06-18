@@ -28,6 +28,14 @@ The following films are intentionally not listed on [analogfilm.space](https://a
 | NoColorStudio No.10 Wide Spectrum | 135 | low availability |
 | Oriental SEAGULL 100 | 135 | low availability |
 | Oriental SEAGULL 400 | 135 | low availability |
+| Orwo DN21 | 135 | low availability |
+| Orwo DP31 | 135 | low availability |
+| Orwo NC400 | 135 | low availability |
+| Orwo NC500 | 135 | low availability |
+| Orwo NP100 | 135 | low availability |
+| Orwo NP400 | 135 | low availability / not yet released |
+| Orwo PF2 | 135 | low availability |
+| Orwo UN54 | 135 | low availability |
 | SPUR DSX | 120 | low availability, rebranded AGFA Copex Rapid |
 | SPUR DSX | 135 | low availability, rebranded AGFA Copex Rapid |
 | SPUR Ultra R 800 | 135 | low availability |
