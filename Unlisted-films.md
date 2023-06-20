@@ -36,6 +36,12 @@ The following films are intentionally not listed on [analogfilm.space](https://a
 | Orwo NP400 | 135 | low availability / not yet released |
 | Orwo PF2 | 135 | low availability |
 | Orwo UN54 | 135 | low availability |
+| Psych Blues #⁠2 | 135 | low availability |
+| Psych Blues #⁠3 | 135 | low availability |
+| Psych Blues #⁠4 | 135 | low availability |
+| Psych Blues #⁠5 | 135 | low availability |
+| Psych Blues #⁠6 | 135 | low availability |
+| Psych Blues A | 120 | low availability |
 | SPUR DSX | 120 | low availability, rebranded AGFA Copex Rapid |
 | SPUR DSX | 135 | low availability, rebranded AGFA Copex Rapid |
 | SPUR Ultra R 800 | 135 | low availability |
