@@ -42,6 +42,18 @@ The following films are intentionally not listed on [analogfilm.space](https://a
 | Psych Blues #⁠5 | 135 | low availability |
 | Psych Blues #⁠6 | 135 | low availability |
 | Psych Blues A | 120 | low availability |
+| Silberra 52XX | 135 | low availability |
+| Silberra 54UN | 135 | low availability |
+| Silberra 74N+ | 135 | low availability |
+| Silberra Orta 50 | 135 | low availability |
+| Silberra Pan 50 | 135 | low availability |
+| Silberra Pan 100 | 135 | low availability |
+| Silberra Pan 160 | 135 | low availability |
+| Silberra Pan 200 | 135 | low availability |
+| Silberra Pan 200 | 120 | low availability |
+| Silberra S25 | 135 | low availability |
+| Silberra U200 | 135 | low availability |
+| Silberra U400 | 135 | low availability |
 | SPUR DSX | 120 | low availability, rebranded AGFA Copex Rapid |
 | SPUR DSX | 135 | low availability, rebranded AGFA Copex Rapid |
 | SPUR Ultra R 800 | 135 | low availability |
