@@ -14,6 +14,7 @@ The following films are intentionally not listed on [analogfilm.space](https://a
 | Arista EDU 200 | 135 | low availability, rebranded Foma |
 | Arista EDU 400 | 120 | low availability, rebranded Foma |
 | Arista EDU 400 | 135 | low availability, rebranded Foma |
+| Euphoric 100 | 135 | low availability |
 | FOTOIMPEX CHM 100 | 135 | discontinued |
 | FOTOIMPEX CHM 400 | 135 | discontinued |
 | FUJIFILM Neopan 400CN | 135 | discontinued |
