@@ -24,6 +24,7 @@ The following films are intentionally not listed on [analogfilm.space](https://a
 | KONO! Kolorit 250 | 135 | discontinued |
 | KONO! Kolorit 400 | 135 | discontinued |
 | KONO! Schwarz-Weiß 100 | 135 | discontinued |
+| Luminar 100 | 135 | low availability |
 | NoColorStudio No.5 High Contrast | 135 | low availability |
 | NoColorStudio No.10 Wide Spectrum | 135 | low availability |
 | Oriental SEAGULL 100 | 135 | low availability |
