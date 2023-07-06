@@ -1,6 +1,6 @@
 The following films are intentionally not listed on [analogfilm.space](https://analogfilm.space):
 
-| Film | Format| Reason |
+| Film | Format | Reason |
 | - | - | - |
 | AGFA Copex Rapid | 120 | low availability |
 | AGFA Copex Rapid | 135 | low availability |
